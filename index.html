@@ -1,160 +1,308 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ERNIX-PROTECH — practical technology, digital and IT solutions for modern businesses.">
-  <meta name="theme-color" content="#081225">
-  <title>ERNIX-PROTECH | Technology. Simplified.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--bg:#07101f;--panel:#0d1a2e;--panel2:#10213a;--text:#f4f7fc;--muted:#a7b5c9;--blue:#42a5ff;--cyan:#6ce3f5;--line:rgba(255,255,255,.1);--white:#fff;--max:1160px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}.container{width:min(var(--max),calc(100% - 44px));margin:auto}.eyebrow{color:var(--cyan);font-size:.76rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}.section{padding:100px 0}.section-head{max-width:690px;margin-bottom:42px}.section-head h2{font:800 clamp(2rem,4vw,3.2rem)/1.12 Manrope,sans-serif;letter-spacing:-.045em;margin:12px 0}.section-head p,.muted{color:var(--muted)}.gradient{background:linear-gradient(100deg,#fff 10%,#91d8ff 70%,#6ce3f5);-webkit-background-clip:text;background-clip:text;color:transparent}
-    header{position:sticky;top:0;z-index:20;background:rgba(7,16,31,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font:800 1.05rem Manrope,sans-serif;letter-spacing:.02em}.brand-mark{height:38px;width:38px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,#48b8ff,#1755b7);box-shadow:0 8px 30px #1878cf44;color:#061326;font-weight:900}.navlinks{display:flex;align-items:center;gap:28px;color:#c2ccda;font-size:.91rem}.navlinks a:hover{color:#fff}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:10px;font-weight:700;border:1px solid transparent;transition:.2s}.nav-cta,.btn-primary{background:linear-gradient(110deg,#42a5ff,#2472dc);color:#041326;box-shadow:0 10px 28px #1673d533}.nav-cta:hover,.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn-outline{border-color:var(--line);color:#eaf2ff;background:#ffffff08}.btn-outline:hover{border-color:#57baff;background:#42a5ff12}.menu{display:none;background:none;border:0;color:white;font-size:1.5rem}
-    .hero{position:relative;overflow:hidden;padding:92px 0 90px;background:radial-gradient(ellipse at 80% 35%,#14539a55,transparent 42%),radial-gradient(ellipse at 15% 90%,#087d9950,transparent 35%)}.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,#000,transparent 90%);pointer-events:none}.hero-grid{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:55px;align-items:center}.hero h1{font:800 clamp(2.8rem,6vw,5.25rem)/1.04 Manrope,sans-serif;letter-spacing:-.065em;margin:18px 0 22px}.hero-copy{max-width:600px;color:#b5c4d8;font-size:1.08rem}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin:30px 0 32px}.trustline{display:flex;gap:22px;flex-wrap:wrap;color:#9eb0c6;font-size:.83rem}.trustline span:before{content:"✓";color:var(--cyan);font-weight:900;margin-right:8px}.visual{min-height:420px;position:relative;display:grid;place-items:center}.orb{position:absolute;width:310px;height:310px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#76dfff,#247bd4 38%,#10284b 70%,transparent 72%);filter:drop-shadow(0 0 65px #2589ed55);opacity:.82}.visual-card{position:relative;width:min(100%,420px);padding:26px;border:1px solid #9bdcff35;border-radius:22px;background:linear-gradient(145deg,#142a48dd,#0a1729ee);box-shadow:0 28px 90px #0008;backdrop-filter:blur(12px)}.visual-top{display:flex;justify-content:space-between;align-items:center;color:#b8c9dc;font-size:.8rem}.status{color:#77e5c0}.visual-card h3{font:700 1.5rem Manrope;margin:25px 0 6px}.visual-card p{color:#aebed2;font-size:.9rem}.metric-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}.metric{padding:15px;border:1px solid var(--line);border-radius:13px;background:#ffffff08}.metric strong{display:block;font:800 1.3rem Manrope;color:#8bd7ff}.metric small{color:#a9b8cb}.floating-chip{position:absolute;padding:12px 15px;background:#10243d;border:1px solid #8edaff40;border-radius:12px;box-shadow:0 12px 35px #0006;color:#dceeff;font-size:.83rem}.chip-one{top:48px;right:0}.chip-two{bottom:48px;left:0}
-    .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0a1729}.strip-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:22px 0;color:#b5c5d8;font-size:.9rem}.strip strong{color:#fff}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:27px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,#10213a,#0b1729);transition:.25s}.card:hover{transform:translateY(-5px);border-color:#4aafff66}.icon{height:48px;width:48px;border-radius:14px;display:grid;place-items:center;background:#2b8de522;color:#70caff;font-size:1.35rem;margin-bottom:22px}.card h3{font:700 1.15rem Manrope;margin:0 0 10px}.card p{color:var(--muted);font-size:.94rem;margin:0}.card a{display:inline-block;color:#78caff;font-weight:700;font-size:.88rem;margin-top:20px}
-    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}.about-art{min-height:390px;border-radius:22px;border:1px solid #5abaff35;background:radial-gradient(circle at 50% 35%,#1a69b6 0,#123b69 24%,#0d2039 58%,#0a1729 100%);display:grid;place-items:center;position:relative;overflow:hidden}.about-art:before,.about-art:after{content:"";position:absolute;border:1px solid #8ad8ff40;border-radius:50%;width:280px;height:280px}.about-art:after{width:390px;height:390px}.about-symbol{font:800 5.5rem Manrope;color:#b5eaff;text-shadow:0 0 45px #48b8ff99;z-index:1}.about-copy h2{font:800 clamp(2rem,4vw,3.1rem)/1.13 Manrope;letter-spacing:-.05em;margin:12px 0 20px}.about-copy p{color:var(--muted)}.checklist{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:25px 0}.checklist span{color:#dce8f8;font-size:.92rem}.checklist span:before{content:"✓";color:var(--cyan);margin-right:9px;font-weight:900}
-    .why{background:linear-gradient(180deg,#0a1729,#081321)}.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.why-item{padding:23px 20px;border-left:2px solid #3a9de9;background:#ffffff05}.why-item strong{display:block;font:700 1.02rem Manrope;margin-bottom:8px}.why-item p{color:var(--muted);font-size:.88rem;margin:0}
-    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{padding:25px;border-top:1px solid #58baff66}.step-num{font:800 2rem Manrope;color:#5cbaff}.step h3{font:700 1.1rem Manrope}.step p{color:var(--muted);font-size:.93rem}
-    .testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.quote{padding:25px;border:1px solid var(--line);background:#0d1a2e;border-radius:16px}.stars{color:#8ad6ff;letter-spacing:3px}.quote blockquote{margin:17px 0;color:#d5dfed}.quote small{color:#9eb0c6}
-    .faq-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}.faq-wrap h2{font:800 clamp(2rem,4vw,3rem)/1.1 Manrope;letter-spacing:-.05em}.faq details{border-bottom:1px solid var(--line);padding:19px 0}.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:20px}.faq summary:after{content:"+";color:var(--cyan);font-size:1.25rem}.faq details[open] summary:after{content:"−"}.faq details p{color:var(--muted);margin:12px 0 0}
-    .contact{background:radial-gradient(ellipse at 85% 50%,#14539a55,transparent 45%),#0b1729}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px}.contact h2{font:800 clamp(2.1rem,4vw,3.3rem)/1.1 Manrope;letter-spacing:-.05em;margin:12px 0}.contact-info{display:grid;gap:15px;margin-top:28px}.contact-line{display:flex;gap:13px;align-items:center;color:#d7e4f4}.contact-line b{display:block;font-size:.9rem}.contact-line small{color:#9eb0c6}.contact-form{padding:28px;background:#10213a;border:1px solid var(--line);border-radius:18px}.field{margin-bottom:15px}.field label{display:block;color:#d9e5f4;font-size:.86rem;margin-bottom:7px}.field input,.field textarea{width:100%;padding:13px 14px;border-radius:9px;border:1px solid #ffffff1c;background:#091629;color:#fff;outline:none}.field input:focus,.field textarea:focus{border-color:#4baeff}.field textarea{min-height:120px;resize:vertical}.contact-form button{width:100%;cursor:pointer}
-    footer{padding:30px 0;border-top:1px solid var(--line);background:#060d18}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;color:#9aabc0;font-size:.85rem}.footer-links{display:flex;gap:18px}.footer-links a:hover{color:white}.float-wa{position:fixed;right:22px;bottom:22px;z-index:15;padding:13px 17px;border-radius:999px;background:#1b9c70;color:white;font-weight:800;box-shadow:0 10px 35px #0008}
-    @media(max-width:900px){.hero-grid,.about-grid,.faq-wrap,.contact-grid{grid-template-columns:1fr}.hero-grid{gap:20px}.visual{min-height:350px}.cards,.testimonials{grid-template-columns:repeat(2,1fr)}.why-grid{grid-template-columns:repeat(2,1fr)}.about-art{min-height:300px}.faq-wrap{gap:10px}}
-    @media(max-width:650px){.container{width:min(var(--max),calc(100% - 32px))}.section{padding:72px 0}.nav{height:68px}.menu{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:#091629;padding:20px 24px 25px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.nav-cta{display:none}.hero{padding:65px 0 55px}.hero h1{font-size:2.8rem}.visual{min-height:330px}.orb{width:240px;height:240px}.chip-one{right:-5px}.chip-two{left:-5px}.cards,.testimonials,.why-grid,.steps{grid-template-columns:1fr}.checklist{grid-template-columns:1fr}.strip-inner{justify-content:flex-start}.contact-form{padding:20px}.float-wa{right:14px;bottom:14px;font-size:.85rem}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071426">
+<meta name="description" content="Sky Shield Solutions® — digital investigation and evidence documentation services.">
+<title>Sky Shield Solutions® | Digital Investigation & Evidence Services</title>
+<style>
+:root{--bg:#071426;--bg2:#091a2d;--panel:#10243a;--panel2:#0b1c30;--blue:#258df0;--blue2:#69baff;--silver:#e8eef5;--muted:#a5b4c5;--line:#203c58;--gold:#c4d2e2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Inter,Arial,Helvetica,sans-serif;background:var(--bg);color:var(--silver);line-height:1.7}
+a{color:inherit}
+.navbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:15px 5%;background:rgba(7,20,38,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+.logo{font-size:1.05rem;font-weight:900;letter-spacing:1.4px;text-decoration:none;white-space:nowrap}
+.logo b{color:var(--blue2)}
+.navlinks{display:flex;align-items:center;gap:20px}
+.navlinks a{text-decoration:none;color:#d8e2ee;font-size:.76rem;font-weight:800;letter-spacing:.06em}
+.navlinks a:hover{color:var(--blue2)}
+.navlinks .nav-cta{border:1px solid var(--blue2);padding:8px 13px;border-radius:7px}
+.menu{display:none;background:transparent;border:1px solid var(--blue2);color:white;font-size:1.4rem;width:43px;height:41px;border-radius:7px}
+.hero{min-height:610px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px;padding:80px 8%;background:radial-gradient(circle at 78% 42%,#1688ed28,transparent 34%),linear-gradient(130deg,#071426,#0b2038 58%,#071426);border-bottom:1px solid var(--line)}
+.eyebrow,.section-label{color:var(--blue2);letter-spacing:3px;font-size:.74rem;font-weight:900;text-transform:uppercase}
+.hero h1{font-size:clamp(2.8rem,5.5vw,5.1rem);line-height:1.04;letter-spacing:-2px;margin:20px 0}
+.hero h1 span{display:block;color:var(--blue2)}
+.hero p.lead{color:#b3c2d2;font-size:1.08rem;max-width:610px;margin-bottom:28px}
+.actions{display:flex;flex-wrap:wrap;gap:13px}
+.btn{display:inline-block;padding:12px 21px;border-radius:8px;text-decoration:none;font-weight:900;font-size:.86rem;transition:.2s}
+.btn-primary{background:linear-gradient(110deg,#8acaff,#258df0);color:#071426;box-shadow:0 8px 25px #258df033}
+.btn-outline{border:1px solid #4b9de7;color:#eaf4ff;background:#ffffff08}
+.btn:hover{transform:translateY(-3px)}
+.hero-art{min-height:340px;display:grid;place-items:center}
+.shield-art{width:min(100%,460px);aspect-ratio:1.2;position:relative;display:grid;place-items:center;border:1px solid #5aa9ed55;border-radius:25px;background:radial-gradient(circle at center,#268fe52a,transparent 57%),linear-gradient(145deg,#142d48,#081629);box-shadow:0 0 60px #258df01c,inset 0 0 45px #258df018;overflow:hidden}
+.shield-art:before,.shield-art:after{content:"";position:absolute;inset:12%;border:1px solid #4e9fe044;border-radius:22px;transform:rotate(12deg)}
+.shield-art:after{inset:22%;transform:rotate(-12deg)}
+.shield-core{z-index:1;width:142px;height:142px;border:2px solid var(--blue2);border-radius:32px;display:grid;place-items:center;background:#0b2038;box-shadow:0 0 35px #258df055}
+.shield-core svg{width:72px;height:72px;stroke:#9bd2ff;fill:none;stroke-width:1.6}
+.dot{position:absolute;width:10px;height:10px;border-radius:50%;background:#80c8ff;box-shadow:0 0 15px #69baff}
+.d1{top:17%;left:18%}.d2{top:24%;right:15%}.d3{bottom:17%;left:15%}.d4{bottom:15%;right:20%}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:30px 8%;background:#08182a;border-bottom:1px solid var(--line)}
+.trust article{display:flex;gap:14px;align-items:center}
+.trust .symbol{color:var(--blue2);font-size:1.8rem}
+.trust h3{font-size:.9rem}.trust p{color:var(--muted);font-size:.8rem}
+section{padding:82px 7%}
+.section-label{text-align:center;margin-bottom:9px}
+.section-title{text-align:center;font-size:clamp(1.9rem,4vw,2.8rem);letter-spacing:-.8px;margin-bottom:13px}
+.section-desc{max-width:760px;margin:0 auto 38px;text-align:center;color:var(--muted)}
+#services{background:radial-gradient(circle at 50% 0,#258df018,transparent 45%)}
+.services{display:grid;grid-template-columns:repeat(5,1fr);gap:15px;max-width:1400px;margin:auto}
+.service{padding:25px 17px;background:linear-gradient(145deg,#112942,#0a1b2e);border:1px solid var(--line);border-radius:13px;text-align:center;transition:.25s}
+.service:hover{transform:translateY(-6px);border-color:var(--blue2);box-shadow:0 15px 35px #0003}
+.service .ico{font-size:2rem;color:var(--blue2);margin-bottom:11px}
+.service h3{font-size:.98rem;margin-bottom:9px}
+.service p{font-size:.81rem;color:var(--muted);line-height:1.65}
+#about{background:#091a2d}
+.aboutbox{max-width:920px;margin:auto;text-align:center}
+.aboutbox p{color:#b4c2d1;margin:0 auto 15px}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}
+.value{padding:20px;border:1px solid var(--line);border-radius:11px;background:#0c2036}
+.value strong{display:block;color:#dcecff;margin-bottom:5px}
+.value span{color:var(--muted);font-size:.85rem}
+#reviews{background:linear-gradient(180deg,#071426,#0a1c30)}
+.review-layout{max-width:1080px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.panel{padding:25px;background:#0d2137;border:1px solid var(--line);border-radius:13px}
+.panel h3{font-size:1.08rem;margin-bottom:6px}
+.help,.muted{color:var(--muted);font-size:.86rem}
+.review-list{display:grid;gap:12px;margin-top:17px}
+.review-card{padding:16px;background:#08182a;border:1px solid #25435f;border-radius:9px}
+.review-head{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:7px}
+.review-stars{color:#f2c96d;white-space:nowrap}
+.review-date{font-size:.74rem;color:#8197ad;margin-top:8px}
+.review-empty{padding:17px;text-align:center;color:var(--muted);border:1px dashed #36536e;border-radius:9px;margin-top:16px}
+.review-form{display:grid;gap:12px;margin-top:17px}
+.review-form label{display:block;font-size:.84rem;font-weight:800;margin-bottom:5px}
+.review-form input,.review-form textarea,.review-form select{width:100%;padding:11px 12px;border-radius:7px;border:1px solid #35536f;background:#071426;color:white;font:inherit}
+.review-form textarea{min-height:105px;resize:vertical}
+.review-form input:focus,.review-form textarea:focus,.review-form select:focus{outline:2px solid var(--blue)}
+.submit{border:0;border-radius:7px;padding:12px;background:linear-gradient(110deg,#8acaff,#258df0);color:#071426;font-weight:900;cursor:pointer}
+.submit:disabled{opacity:.6;cursor:wait}
+.status{min-height:22px;font-size:.84rem;color:var(--muted)}
+.status.success{color:#8ee2b0}.status.error{color:#ff9a9a}
+.honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+#faqs{background:#091a2d}
+.faqs{max-width:900px;margin:auto}
+.faq{margin-bottom:11px;border:1px solid #294660;border-radius:9px;background:#0d2137;overflow:hidden}
+.faq button{width:100%;padding:17px 20px;background:none;border:0;color:#f1f6fc;text-align:left;display:flex;justify-content:space-between;gap:15px;font-size:.94rem;font-weight:800;cursor:pointer}
+.faq button span{color:var(--blue2);font-size:1.3rem;transition:.2s}
+.answer{max-height:0;overflow:hidden;padding:0 20px;color:var(--muted);transition:max-height .25s,padding .25s;font-size:.9rem}
+.faq.active .answer{max-height:230px;padding:0 20px 18px}
+.faq.active button span{transform:rotate(45deg)}
+#contact{background:radial-gradient(circle at 50% 0,#258df018,transparent 48%)}
+.contact-grid{max-width:920px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.contact-panel{padding:24px;background:#0d2137;border:1px solid var(--line);border-radius:12px}
+.contact-panel h3{margin-bottom:8px}.contact-panel p{color:var(--muted);font-size:.9rem}
+.contact-link{display:inline-block;color:#8acaff;font-weight:800;text-decoration:none;margin:8px 10px 0 0;overflow-wrap:anywhere}
+footer{padding:35px 7% 23px;background:#05101e;border-top:1px solid var(--line);text-align:center}
+footer strong{letter-spacing:1.5px}footer p{color:#91a5ba;font-size:.82rem;margin-top:8px}
+.footer-links{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;margin:16px 0}
+.footer-links a{color:#c1d0df;text-decoration:none;font-size:.85rem}
+.legal{max-width:850px;margin:13px auto 0;color:#7f94aa;font-size:.74rem}
+.floating{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:100;display:flex;flex-direction:column;gap:10px}
+.float-link{width:49px;height:49px;border-radius:15px;display:grid;place-items:center;background:rgba(12,34,57,.96);border:1px solid #5485ae77;color:#bfe2ff;box-shadow:0 8px 25px #0005;backdrop-filter:blur(10px);text-decoration:none;transition:.2s;position:relative}
+.float-link:hover{transform:translateX(-5px);border-color:#80c8ff;background:#15395d}
+.float-link svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.float-link.wa{color:#75e4a2}.float-link.tg{color:#78caff}.float-link.th{color:#f1f5fa}
+.tooltip{position:absolute;right:59px;white-space:nowrap;background:#eaf4ff;color:#10243a;padding:7px 10px;border-radius:7px;font-size:.72rem;font-weight:800;opacity:0;pointer-events:none;transition:.2s}
+.float-link:hover .tooltip{opacity:1}
+@media(max-width:1050px){.services{grid-template-columns:repeat(3,1fr)}.navlinks{gap:12px}}
+@media(max-width:760px){
+.navbar{padding:12px 5%}.menu{display:block}
+.navlinks{display:none;position:absolute;top:100%;left:0;right:0;padding:16px 5%;background:#071426;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}
+.navlinks.open{display:flex}.navlinks a{padding:8px;font-size:.88rem}
+.hero{grid-template-columns:1fr;padding:62px 7%;min-height:auto}.hero-art{min-height:270px}
+.trust{grid-template-columns:1fr;padding:25px 7%}
+.services{grid-template-columns:1fr 1fr}
+section{padding:65px 7%}.review-layout,.contact-grid{grid-template-columns:1fr}
+.floating{right:9px;gap:8px}.float-link{width:43px;height:43px;border-radius:13px}.tooltip{display:none}
+}
+@media(max-width:440px){.services{grid-template-columns:1fr}.hero h1{font-size:2.65rem}.shield-core{width:118px;height:118px}}
+</style>
 </head>
 <body>
-<header>
-  <div class="container nav">
-    <a class="brand" href="#home"><span class="brand-mark">E</span><span>ERNIX-PROTECH</span></a>
-    <button class="menu" id="menuBtn" aria-label="Open navigation">☰</button>
-    <nav class="navlinks" id="navLinks">
-      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#why">Why Us</a><a href="#faq">FAQs</a><a href="#contact">Contact</a>
-    </nav>
-    <a class="nav-cta" href="#contact">Let's Talk <span>↗</span></a>
-  </div>
+<header class="navbar">
+  <a class="logo" href="#home">SKY SHIELD <b>SOLUTIONS®</b></a>
+  <button class="menu" id="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="navlinks" id="navlinks">
+    <a href="#home">HOME</a><a href="#services">SERVICES</a><a href="#about">ABOUT</a><a href="#reviews">REVIEWS</a><a href="#faqs">FAQS</a><a class="nav-cta" href="#contact">CONTACT</a>
+  </nav>
 </header>
+
 <main>
-  <section class="hero" id="home">
-    <div class="container hero-grid">
-      <div>
-        <div class="eyebrow">Technology • Innovation • Solutions</div>
-        <h1>Make technology work <span class="gradient">for you.</span></h1>
-        <p class="hero-copy">Practical digital and technology solutions that help individuals and businesses work smarter, connect better and move forward with confidence.</p>
-        <div class="hero-actions"><a class="btn btn-primary" href="#services">Explore our services <span>↗</span></a><a class="btn btn-outline" href="#contact">Talk to our team</a></div>
-        <div class="trustline"><span>People-first support</span><span>Practical solutions</span><span>Built around your goals</span></div>
-      </div>
-      <div class="visual" aria-label="Abstract technology illustration">
-        <div class="orb"></div>
-        <div class="floating-chip chip-one">✦ Digital possibilities</div>
-        <div class="floating-chip chip-two">⌘ Smart solutions</div>
-        <div class="visual-card">
-          <div class="visual-top"><span>ERNIX / DIGITAL SYSTEMS</span><span class="status">● READY TO BUILD</span></div>
-          <h3>Ideas into impact.</h3><p>Technology should make your next step clearer, easier and more effective.</p>
-          <div class="metric-grid"><div class="metric"><strong>01</strong><small>Understand</small></div><div class="metric"><strong>02</strong><small>Plan</small></div><div class="metric"><strong>03</strong><small>Build</small></div><div class="metric"><strong>04</strong><small>Support</small></div></div>
-        </div>
-      </div>
+<section class="hero" id="home">
+  <div>
+    <div class="eyebrow">DIGITAL INVESTIGATION &amp; EVIDENCE</div>
+    <h1>DIGITAL EVIDENCE.<span>REAL ANSWERS.</span></h1>
+    <p class="lead">Professional digital investigation and evidence documentation services designed to help you understand the facts, organize information, and move forward with greater clarity.</p>
+    <div class="actions"><a class="btn btn-primary" href="#contact">CONTACT US</a><a class="btn btn-outline" href="#services">EXPLORE SERVICES</a></div>
+  </div>
+  <div class="hero-art"><div class="shield-art">
+    <i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i><i class="dot d4"></i>
+    <div class="shield-core"><svg viewBox="0 0 64 64"><path d="M32 5 53 13v15c0 14-9 24-21 30C20 52 11 42 11 28V13L32 5Z"/><path d="m22 31 7 7 14-16"/></svg></div>
+  </div></div>
+</section>
+
+<div class="trust">
+  <article><span class="symbol">◈</span><div><h3>DISCRETION</h3><p>Respectful handling of sensitive matters.</p></div></article>
+  <article><span class="symbol">▣</span><div><h3>DOCUMENTATION</h3><p>Clear and organized information.</p></div></article>
+  <article><span class="symbol">◷</span><div><h3>RESPONSIVE SUPPORT</h3><p>Direct and straightforward communication.</p></div></article>
+</div>
+
+<section id="services">
+  <p class="section-label">WHAT WE DO</p><h2 class="section-title">Our Professional Services</h2>
+  <p class="section-desc">We focus on digital information, documentation, analysis, and evidence organization for personal, business, and legal situations.</p>
+  <div class="services">
+    <article class="service"><div class="ico">◉</div><h3>Digital Forensics</h3><p>Review and documentation of relevant digital information from devices, files, applications, and other sources that can lawfully be accessed.</p></article>
+    <article class="service"><div class="ico">⌕</div><h3>Infidelity Investigations</h3><p>Discreet investigation and documentation relating to suspected relationship misconduct, with a focus on facts and lawful access to information.</p></article>
+    <article class="service"><div class="ico">▱</div><h3>Data Recovery Assistance</h3><p>Assistance with locating and organizing relevant lost, deleted, or existing digital information where recovery is technically possible.</p></article>
+    <article class="service"><div class="ico">◇</div><h3>Fraud Investigations</h3><p>Review and documentation of information relevant to suspected fraud, scams, and other digital or financial misconduct.</p></article>
+    <article class="service"><div class="ico">⚖</div><h3>Legal Documentation</h3><p>Organized digital findings and documentation that may assist clients and their legal representatives in understanding a matter.</p></article>
+  </div>
+</section>
+
+<section id="about">
+  <p class="section-label">ABOUT SKY SHIELD SOLUTIONS®</p><h2 class="section-title">Clarity When The Details Matter.</h2>
+  <div class="aboutbox">
+    <p>Sky Shield Solutions® provides digital investigation and evidence documentation services with an emphasis on discretion, organization, and attention to detail.</p>
+    <p>Situations involving relationships, suspected fraud, business disputes, or legal matters can leave people uncertain about what to believe or what to do next. Our aim is to help clients organize relevant information so they can better understand the available facts and make informed decisions.</p>
+    <p>Every situation is different. We communicate clearly about the scope of a request, the information that may be reviewed, and any relevant limitations.</p>
+    <div class="values">
+      <div class="value"><strong>Professionalism</strong><span>Thoughtful, clear and respectful service.</span></div>
+      <div class="value"><strong>Confidentiality-minded</strong><span>Discreet handling within agreed and lawful limits.</span></div>
+      <div class="value"><strong>Clarity</strong><span>Organized information to support informed decisions.</span></div>
     </div>
-  </section>
-  <div class="strip"><div class="container strip-inner"><span><strong>Our approach</strong> — clear advice, useful technology</span><span>Digital experiences</span><span>Business support</span><span>Reliable partnership</span></div></div>
-  <section class="section" id="services">
-    <div class="container">
-      <div class="section-head"><div class="eyebrow">What we do</div><h2>Technology services for <span class="gradient">real-world needs.</span></h2><p>From getting your business online to improving the way you work, ERNIX-PROTECH helps you find the right digital direction.</p></div>
-      <div class="cards">
-        <article class="card"><div class="icon">⌘</div><h3>Website Digital Forensics</h3><p>Modern, Review and documentation relevant digital information from devices files, application and other sources that can lawfully be accessed.</p><a href="#contact">Discuss a website ↗</a></article>
-        <article class="card"><div class="icon">▦</div><h3>Software & Digital Solutions</h3><p>Practical digital tools and workflow ideas designed around the way you or your business operate.</p><a href="#contact">Discuss a solution ↗</a></article>
-        <article class="card"><div class="icon">⌁</div><h3>Infidelity investigation and documentation relating to suspected relationship misconduct, with a focus on facts and lawful access to information</h3><p>Clear guidance for everyday technology needs, setup questions, troubleshooting and better IT decisions.</p><a href="#contact">Get guidance ↗</a></article>
-        <article class="card"><div class="icon">◎</div><h3>Data Recovery Assistant </h3><p>assistance with locating and organizing relevant lost deleted or existing digital information where recovery is technically possible.</p><a href="#contact">Build your brand ↗</a></article>
-        <article class="card"><div class="icon">↗</div><h3>Fraud investigation</h3><p>Review and documentation of information relevant to suspect fraud scams, and other digital or financial misconduct.</p><a href="#contact">Grow your reach ↗</a></article>
-        <article class="card"><div class="icon">⌘</div><h3>Computer & Network Solutions</h3><p>Support with computer, connectivity and basic network needs for home and business environments.</p><a href="#contact">Talk to us ↗</a></article>
-      </div>
-    </div>
-  </section>
-  <section class="section" id="about">
-    <div class="container about-grid">
-      <div class="about-art"><div class="about-symbol">E<span style="color:#fff">/</span>P</div></div>
-      <div class="about-copy"><div class="eyebrow">About ERNIX-PROTECH</div><h2>Technology with <span class="gradient">purpose.</span></h2><p>ERNIX-PROTECH is a technology-focused business built around one simple idea: useful technology should be understandable, accessible and aligned with the people who use it.</p><p>We aim to help individuals, entrepreneurs and organisations make confident digital decisions — whether they are starting from scratch, improving an existing setup or exploring a new idea.</p><div class="checklist"><span>Solutions shaped around you</span><span>Clear communication</span><span>Modern digital thinking</span><span>Support that puts people first</span></div><a class="btn btn-primary" href="#contact">Get to know us <span>↗</span></a></div>
-    </div>
-  </section>
-  <section class="section why" id="why">
-    <div class="container"><div class="section-head"><div class="eyebrow">Why choose us</div><h2>A smarter way to approach <span class="gradient">technology.</span></h2><p>Good technology is not about complexity. It is about making the right things work better.</p></div>
-      <div class="why-grid">
-        <div class="why-item"><strong>Practical thinking</strong><p>We focus on solutions that address the need, not technology for its own sake.</p></div>
-        <div class="why-item"><strong>Modern approach</strong><p>We value clean design, useful tools and current digital practices.</p></div>
-        <div class="why-item"><strong>Clear communication</strong><p>You should understand what is being proposed and what happens next.</p></div>
-        <div class="why-item"><strong>Customer-focused</strong><p>Your goals and experience guide the work from first conversation onward.</p></div>
-      </div>
-    </div>
-  </section>
-  <section class="section">
-    <div class="container"><div class="section-head"><div class="eyebrow">How we work</div><h2>Simple steps. <span class="gradient">Clear direction.</span></h2><p>A straightforward process keeps the focus on what you need and the result you want.</p></div>
-      <div class="steps"><div class="step"><div class="step-num">01</div><h3>We listen</h3><p>We learn about your business, your challenge and what a successful outcome looks like.</p></div><div class="step"><div class="step-num">02</div><h3>We plan</h3><p>We outline a suitable approach, explain the options and agree on the next steps.</p></div><div class="step"><div class="step-num">03</div><h3>We deliver</h3><p>We work towards the agreed solution and help you understand how to move forward.</p></div></div>
-    </div>
-  </section>
-  <section class="section" id="testimonials">
-    <div class="container"><div class="section-head"><div class="eyebrow">Client experience</div><h2>Built on trust and <span class="gradient">good service.</span></h2><p>We believe every successful project starts with listening and ends with a customer who knows what comes next.</p></div>
-      <div class="testimonials">
-        <div class="quote"><div class="stars">★★★★★</div><blockquote>“Your experience matters. We aim to make every conversation clear, helpful and focused on your goals.”</blockquote><small>Our service promise</small></div>
-        <div class="quote"><div class="stars">★★★★★</div><blockquote>“The right technology should save effort, solve a real problem and make the next step easier.”</blockquote><small>Our approach</small></div>
-        <div class="quote"><div class="stars">★★★★★</div><blockquote>“We value long-term relationships built through honest communication and dependable support.”</blockquote><small>Our commitment</small></div>
-      </div>
-      <p class="muted" style="font-size:.82rem;margin-top:14px">These are brand statements, not customer reviews. Replace this section with genuine client testimonials when available.</p>
-    </div>
-  </section>
-  <section class="section" id="faq">
-    <div class="container faq-wrap"><div><div class="eyebrow">FAQs</div><h2>Questions? <span class="gradient">We've got you.</span></h2><p class="muted">Here are a few things you may want to know before getting started.</p><a class="btn btn-outline" href="#contact">Ask another question</a></div>
-      <div class="faq">
-        <details open><summary>What does ERNIX-PROTECH do?</summary><p>We present a range of technology and digital support services, including website development, digital solutions, IT guidance, branding and online visibility support. Contact us to confirm the service that fits your needs.</p></details>
-        <details><summary>Can I request a service for my small business?</summary><p>Yes. Get in touch with a short description of your business and what you want to achieve. We can discuss a suitable starting point.</p></details>
-        <details><summary>How do I get a quote?</summary><p>Use the contact form or WhatsApp link and describe the service you need. A clear brief helps us understand the work involved.</p></details>
-        <details><summary>Do you offer ongoing support?</summary><p>Support arrangements depend on the service and project. Ask about the options available for your specific requirement.</p></details>
-        <details><summary>How do I get started?</summary><p>Send us a message through the contact section. We will use your enquiry to understand what you need and discuss the next step.</p></details>
-      </div>
-    </div>
-  </section>
-  <section class="section contact" id="contact">
-    <div class="container contact-grid">
-      <div><div class="eyebrow">Get in touch</div><h2>Let's make your next move <span class="gradient">a smart one.</span></h2><p class="muted">Have a project, a question or an idea? Tell us what you are looking to achieve. We'd be glad to start the conversation.</p>
-        <div class="contact-info">
-          <div class="contact-line"><div class="icon" style="margin:0">✉</div><div><b>Email</b><small>hello@yourdomain.com (replace with your email)</small></div></div>
-          <div class="contact-line"><div class="icon" style="margin:0">◉</div><div><b>WhatsApp</b><small>Add your business WhatsApp number before publishing</small></div></div>
-          <div class="contact-line"><div class="icon" style="margin:0">⌖</div><div><b>Location</b><small>Serving clients online — add your business location if desired</small></div></div>
-        </div>
-      </div>
-      <form class="contact-form" id="contactForm">
-        <div class="field"><label for="name">Your name</label><input id="name" name="name" placeholder="Enter your name" required></div>
-        <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
-        <div class="field"><label for="service">What do you need?</label><input id="service" name="service" placeholder="Tell us the service you're interested in"></div>
-        <div class="field"><label for="message">Your message</label><textarea id="message" name="message" placeholder="A few details about your project..." required></textarea></div>
-        <button class="btn btn-primary" type="submit">Prepare my enquiry ↗</button>
-        <p class="muted" style="font-size:.78rem;margin:12px 0 0">This form opens your email app. Add your real business email in the website settings before publishing.</p>
+  </div>
+</section>
+
+<section id="reviews">
+  <p class="section-label">CLIENT FEEDBACK</p><h2 class="section-title">Reviews &amp; Recommendations</h2>
+  <p class="section-desc">We value genuine feedback about communication, discretion, and digital evidence documentation. Reviews are checked before they appear publicly.</p>
+  <div class="review-layout">
+    <div class="panel"><h3>What clients are saying</h3><p class="help">Only reviews approved by Sky Shield Solutions® are displayed.</p><div id="publicReviews" class="review-list" aria-live="polite"><div class="review-empty">Reviews will appear here after approval.</div></div></div>
+    <div class="panel"><h3>Share your experience</h3><p class="help">Your review will be submitted for moderation before publication.</p>
+      <form class="review-form" id="reviewForm">
+        <div><label for="reviewName">Your name</label><input id="reviewName" name="customer_name" maxlength="80" autocomplete="name" required placeholder="Enter your name"></div>
+        <div><label for="reviewRating">Your rating</label><select id="reviewRating" name="rating" required><option value="">Choose a rating</option><option value="5">★★★★★ — Excellent</option><option value="4">★★★★ — Very good</option><option value="3">★★★ — Good</option><option value="2">★★ — Fair</option><option value="1">★ — Poor</option></select></div>
+        <div><label for="reviewText">Your review</label><textarea id="reviewText" name="review_text" maxlength="1200" required placeholder="Tell us about your experience (at least 10 characters)…"></textarea></div>
+        <div class="honeypot" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+        <button class="submit" id="reviewSubmit" type="submit">SUBMIT REVIEW</button><p id="reviewStatus" class="status" role="status" aria-live="polite"></p>
       </form>
     </div>
-  </section>
+  </div>
+</section>
+
+<section id="faqs">
+  <p class="section-label">FREQUENTLY ASKED QUESTIONS</p><h2 class="section-title">Questions? We've Got Answers.</h2>
+  <p class="section-desc">Learn more about our digital investigation and evidence documentation services.</p>
+  <div class="faqs">
+    <div class="faq"><button type="button">What services does Sky Shield Solutions® provide?<span>+</span></button><div class="answer">Our services include digital forensics, infidelity investigation support, data recovery assistance, fraud-related documentation, and organization of digital evidence.</div></div>
+    <div class="faq"><button type="button">How does a digital investigation work?<span>+</span></button><div class="answer">We first discuss your situation and identify the information relevant to your request. Depending on the scope and lawful access, information may then be reviewed, organized, and documented in a clear format.</div></div>
+    <div class="faq"><button type="button">Is my information kept confidential?<span>+</span></button><div class="answer">We understand the sensitive nature of these matters and aim to handle client information discreetly. Please only provide information you are authorized to share. Confidentiality arrangements and any applicable limitations should be discussed before work begins.</div></div>
+    <div class="faq"><button type="button">What types of digital information can be reviewed?<span>+</span></button><div class="answer">Depending on the matter and lawful access, relevant material may include documents, files, messages, emails, application data, call logs, images, and other digital records. Available information depends on the device, platform, and circumstances.</div></div>
+    <div class="faq"><button type="button">Can you recover deleted messages or files?<span>+</span></button><div class="answer">Recovery depends on the device, application, backups, storage condition, and whether relevant data has been overwritten or permanently removed. Recovery cannot be guaranteed. We can discuss what may be technically possible in your situation.</div></div>
+    <div class="faq"><button type="button">Can you help with suspected infidelity?<span>+</span></button><div class="answer">We can discuss lawful ways to review and document relevant information connected to suspected relationship misconduct. We do not promise a particular finding, and the available options depend on the circumstances and permitted access.</div></div>
+    <div class="faq"><button type="button">Can documented evidence be used in court?<span>+</span></button><div class="answer">Organized documentation may assist you or your legal representative. Whether particular evidence is admissible depends on applicable law, how it was obtained, and the details of the case. Consult a qualified lawyer about legal use.</div></div>
+    <div class="faq"><button type="button">How long does an investigation take?<span>+</span></button><div class="answer">Timing depends on the complexity of the request, the amount of information involved, and the type of documentation required. We can discuss a reasonable estimate after learning more about your needs.</div></div>
+    <div class="faq"><button type="button">How much do your services cost?<span>+</span></button><div class="answer">Pricing depends on the nature and scope of the request, the work involved, and the type of report or documentation needed. Contact us to discuss your situation and clarify the scope before proceeding.</div></div>
+    <div class="faq"><button type="button">How do I get started?<span>+</span></button><div class="answer">Contact Sky Shield Solutions® through your chosen contact channel. Briefly explain the type of assistance you need and share only information you are authorized to provide. We can then discuss the next steps.</div></div>
+  </div>
+</section>
+
+<section id="contact">
+  <p class="section-label">GET IN TOUCH</p><h2 class="section-title">Let's Talk About Your Situation.</h2>
+  <p class="section-desc">Choose your preferred channel to contact Sky Shield Solutions®. Our four contact shortcuts are also available on the side of every page.</p>
+  <div class="contact-grid">
+    <div class="contact-panel"><h3>Contact our team</h3><p>For enquiries about our services, use any of the contact options. Contact details will be connected once supplied.</p>
+      <a class="contact-link" data-contact="email" href="#">✉ Email us</a><br>
+      <a class="contact-link" data-contact="whatsapp" href="#">WhatsApp</a><br>
+      <a class="contact-link" data-contact="telegram" href="#">Telegram</a><br>
+      <a class="contact-link" data-contact="threads" href="#">Threads</a>
+    </div>
+    <div class="contact-panel"><h3>Our service commitment</h3><p>We aim to keep communication straightforward, respectful, and discreet. Each request is considered individually, and the scope and limitations of any work should be agreed before proceeding.</p></div>
+  </div>
+</section>
 </main>
-<footer><div class="container footer-row"><a class="brand" href="#home"><span class="brand-mark">E</span><span>ERNIX-PROTECH</span></a><span>© <span id="year"></span> ERNIX-PROTECH. All rights reserved.</span><div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div></div></footer>
-<a class="float-wa" id="waLink" href="#contact" aria-label="Contact on WhatsApp">◉ WhatsApp us</a>
+
+<nav class="floating" aria-label="Quick contact links">
+  <a class="float-link" data-contact="email" href="#" aria-label="Email Sky Shield Solutions"><span class="tooltip">Email</span><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+  <a class="float-link wa" data-contact="whatsapp" href="#" aria-label="WhatsApp Sky Shield Solutions"><span class="tooltip">WhatsApp</span><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.1-4.3A8 8 0 1 1 20 11.5Z"/><path d="M8.5 8.2c.3-.5.6-.5.9-.5h.4c.2 0 .4.1.5.4l.7 1.5c.1.2.1.4-.1.6l-.5.5c-.2.2-.2.4-.1.6.5.8 1.1 1.4 1.9 1.9.2.1.4.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.5.7c.2.1.3.3.3.5 0 .4-.2.9-.6 1.2-.4.4-.9.5-1.6.4-1-.2-2.2-.8-3.4-1.8-1.1-1-1.8-2.2-2-3.2-.2-.8.1-1.5.4-1.9Z"/></svg></a>
+  <a class="float-link tg" data-contact="telegram" href="#" aria-label="Telegram Sky Shield Solutions"><span class="tooltip">Telegram</span><svg viewBox="0 0 24 24"><path d="m21 3-7.2 18-3.7-7.1L3 10.2 21 3Z"/><path d="m10.1 13.9 4.5-4.4"/></svg></a>
+  <a class="float-link th" data-contact="threads" href="#" aria-label="Threads Sky Shield Solutions"><span class="tooltip">Threads</span><svg viewBox="0 0 24 24"><path d="M12 20.5c-4.8 0-8-3.5-8-8.5 0-4.9 3-8.5 8-8.5 4.2 0 7 2.5 7.5 6.3"/><path d="M19.5 12.5c-.2 4.7-2.7 7.8-6.8 7.8-2.6 0-4.3-1.4-4.3-3.5 0-2.2 1.7-3.6 4.4-3.6 2.8 0 4.8 1.3 6.7 3.1"/><path d="M11.7 9.2c2.7 0 4.4 1.7 4.4 4.2"/></svg></a>
+</nav>
+
+<footer>
+  <strong>SKY SHIELD SOLUTIONS®</strong>
+  <p>Professional. Discreet. Detail-Oriented.</p>
+  <div class="footer-links"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#faqs">FAQs</a><a href="#contact">Contact</a></div>
+  <p>© <span id="year"></span> Sky Shield Solutions®. All rights reserved.</p>
+  <p class="legal">Only provide or request access to digital information you are legally authorized to access. Data recovery and investigation outcomes depend on the circumstances and cannot be guaranteed. Legal admissibility is determined by applicable law and the relevant court.</p>
+</footer>
+
 <script>
-  // BEFORE PUBLISHING: replace the sample email and WhatsApp number below.
-  const BUSINESS_EMAIL = "hello@yourdomain.com";
-  const WHATSAPP_NUMBER = ""; // Example: 2348012345678 (country code, no + or spaces)
-  document.getElementById("year").textContent = new Date().getFullYear();
-  const menuBtn=document.getElementById("menuBtn"), navLinks=document.getElementById("navLinks");
-  menuBtn.addEventListener("click",()=>navLinks.classList.toggle("open"));
-  navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>navLinks.classList.remove("open")));
-  const wa=document.getElementById("waLink");
-  if(WHATSAPP_NUMBER){wa.href="https://wa.me/"+WHATSAPP_NUMBER;wa.target="_blank";wa.rel="noopener"}
-  document.getElementById("contactForm").addEventListener("submit",e=>{
-    e.preventDefault();
-    const d=new FormData(e.currentTarget);
-    const subject=encodeURIComponent("Website enquiry from "+d.get("name"));
-    const body=encodeURIComponent("Name: "+d.get("name")+"\nEmail: "+d.get("email")+"\nService: "+d.get("service")+"\n\nMessage:\n"+d.get("message"));
-    window.location.href="mailto:"+BUSINESS_EMAIL+"?subject="+subject+"&body="+body;
-  });
+/* CONTACT SETTINGS — add your own details here before publishing. */
+const CONTACTS = { email:"", whatsapp:"", telegram:"", threads:"" };
+const clean = value => value.trim().replace(/^@/,"");
+const makeUrl = {
+  email: v => v ? `mailto:${v.trim()}` : "",
+  whatsapp: v => v ? `https://wa.me/${v.replace(/\D/g,"")}` : "",
+  telegram: v => v ? (v.startsWith("http") ? v : `https://t.me/${clean(v)}`) : "",
+  threads: v => v ? (v.startsWith("http") ? v : `https://www.threads.net/@${clean(v)}`) : ""
+};
+document.querySelectorAll("[data-contact]").forEach(link=>{
+  const key=link.dataset.contact, url=makeUrl[key](CONTACTS[key]||"");
+  if(url){link.href=url;if(key!=="email"){link.target="_blank";link.rel="noopener noreferrer";}}
+  else{link.addEventListener("click",e=>{e.preventDefault();alert("This contact link is not set up yet. Add your "+key+" details in the CONTACT SETTINGS section of index.html.");});}
+});
+const menu=document.getElementById("menu"), nav=document.getElementById("navlinks");
+menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));menu.textContent=open?"×":"☰";});
+document.querySelectorAll(".navlinks a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menu.setAttribute("aria-expanded","false");menu.textContent="☰";}));
+document.querySelectorAll(".faq button").forEach(b=>b.addEventListener("click",()=>b.parentElement.classList.toggle("active")));
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+
+<!-- Review system: configure with the separate Sky Shield reviews table using setup.sql. -->
+<script type="module">
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+const SUPABASE_URL = 'https://gucimykxsnahflbktysh.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_4hgADfGkp_Qdc2UZjOPjxA_Xn0O3Syi';
+const supabase = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+const TABLE = 'sky_shield_reviews';
+const list=document.getElementById('publicReviews'), form=document.getElementById('reviewForm');
+const status=document.getElementById('reviewStatus'), submit=document.getElementById('reviewSubmit');
+function say(message,kind=''){status.textContent=message;status.className=('status '+kind).trim();}
+function cardFor(r){
+  const card=document.createElement('article');card.className='review-card';
+  const head=document.createElement('div');head.className='review-head';
+  const name=document.createElement('strong');name.textContent=r.customer_name;
+  const stars=document.createElement('span');stars.className='review-stars';stars.textContent='★'.repeat(r.rating)+'☆'.repeat(5-r.rating);
+  head.append(name,stars);const body=document.createElement('p');body.textContent=r.review_text;card.append(head,body);
+  if(r.created_at){const date=document.createElement('p');date.className='review-date';const d=new Date(r.created_at);date.textContent=isNaN(d)?'':d.toLocaleDateString();card.append(date);}
+  return card;
+}
+async function loadReviews(){
+  const {data,error}=await supabase.from(TABLE).select('id,customer_name,review_text,rating,created_at').eq('status','approved').order('created_at',{ascending:false}).limit(30);
+  list.replaceChildren();
+  if(error){const e=document.createElement('div');e.className='review-empty';e.textContent='Reviews are temporarily unavailable. Please check back later.';list.append(e);console.error(error.message);return;}
+  if(!data?.length){const e=document.createElement('div');e.className='review-empty';e.textContent='No approved reviews yet. Be the first to share your experience.';list.append(e);return;}
+  data.forEach(r=>list.append(cardFor(r)));
+}
+form.addEventListener('submit',async event=>{
+  event.preventDefault();const fd=new FormData(form);
+  if(String(fd.get('website')||'').trim())return;
+  const customer_name=String(fd.get('customer_name')||'').trim();
+  const review_text=String(fd.get('review_text')||'').trim();
+  const rating=Number(fd.get('rating'));
+  if(customer_name.length<2||customer_name.length>80){say('Enter a name between 2 and 80 characters.','error');return;}
+  if(review_text.length<10||review_text.length>1200){say('Your review must be between 10 and 1,200 characters.','error');return;}
+  if(!Number.isInteger(rating)||rating<1||rating>5){say('Please choose a rating from 1 to 5.','error');return;}
+  submit.disabled=true;submit.textContent='SUBMITTING…';say('Submitting your review…');
+  const {error}=await supabase.from(TABLE).insert({customer_name,review_text,rating});
+  submit.disabled=false;submit.textContent='SUBMIT REVIEW';
+  if(error){console.error(error.message);say('We could not submit your review. Please try again later.','error');return;}
+  form.reset();say('Thank you! Your review has been received and is awaiting approval.','success');
+});
+loadReviews();
 </script>
 </body>
 </html>
