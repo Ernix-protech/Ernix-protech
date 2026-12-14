@@ -187,7 +187,12 @@ section{padding:65px 7%}.review-layout,.contact-grid{grid-template-columns:1fr}
   <p class="section-label">CLIENT FEEDBACK</p><h2 class="section-title">Reviews &amp; Recommendations</h2>
   <p class="section-desc">We value genuine feedback about communication, discretion, and digital evidence documentation. Reviews are checked before they appear publicly.</p>
   <div class="review-layout">
-    <div class="panel"><h3>What clients are saying</h3><p class="help">Only reviews approved by Sky Shield Solutions® are displayed.</p><div id="publicReviews" class="review-list" aria-live="polite"><div class="review-empty">Reviews will appear here after approval.</div></div></div>
+    <div class="panel"><h3>What clients are saying</h3><p class="help">Only reviews approved by Sky Shield Solutions® are displayed.</p><div id="publicReviews" class="review-list" aria-live="polite">
+      <article class="review-card">
+        <div class="review-head"><strong>Adriana — Spain</strong><span class="review-stars">★★★☆☆</span></div>
+        <p>Overall, I'm very satisfied with the service I received from Sky Shield Solutions. The team was professional, thorough, and attentive to detail, providing well-organized findings that helped me gain a clearer understanding of my situation. My only minor concern was that some of the evidence files were quite large, making them difficult to store and transfer on my phone. I would appreciate an option for compressed files in the future. However, the overall experience was excellent, and I truly appreciate their professionalism, attention to detail, and commitment to client satisfaction.</p>
+      </article>
+    </div></div>
     <div class="panel"><h3>Share your experience</h3><p class="help">Your review will be submitted for moderation before publication.</p>
       <form class="review-form" id="reviewForm">
         <div><label for="reviewName">Your name</label><input id="reviewName" name="customer_name" maxlength="80" autocomplete="name" required placeholder="Enter your name"></div>
@@ -271,6 +276,11 @@ const supabase = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
 const TABLE = 'sky_shield_reviews';
 const list=document.getElementById('publicReviews'), form=document.getElementById('reviewForm');
 const status=document.getElementById('reviewStatus'), submit=document.getElementById('reviewSubmit');
+const approvedReviews=[{
+  customer_name:'Adriana — Spain',
+  review_text:"Overall, I'm very satisfied with the service I received from Sky Shield Solutions. The team was professional, thorough, and attentive to detail, providing well-organized findings that helped me gain a clearer understanding of my situation. My only minor concern was that some of the evidence files were quite large, making them difficult to store and transfer on my phone. I would appreciate an option for compressed files in the future. However, the overall experience was excellent, and I truly appreciate their professionalism, attention to detail, and commitment to client satisfaction.",
+  rating:3
+}];
 function say(message,kind=''){status.textContent=message;status.className=('status '+kind).trim();}
 function cardFor(r){
   const card=document.createElement('article');card.className='review-card';
@@ -284,8 +294,9 @@ function cardFor(r){
 async function loadReviews(){
   const {data,error}=await supabase.from(TABLE).select('id,customer_name,review_text,rating,created_at').eq('status','approved').order('created_at',{ascending:false}).limit(30);
   list.replaceChildren();
-  if(error){const e=document.createElement('div');e.className='review-empty';e.textContent='Reviews are temporarily unavailable. Please check back later.';list.append(e);console.error(error.message);return;}
-  if(!data?.length){const e=document.createElement('div');e.className='review-empty';e.textContent='No approved reviews yet. Be the first to share your experience.';list.append(e);return;}
+  approvedReviews.forEach(r=>list.append(cardFor(r)));
+  if(error){console.error(error.message);return;}
+  if(!data?.length)return;
   data.forEach(r=>list.append(cardFor(r)));
 }
 form.addEventListener('submit',async event=>{
