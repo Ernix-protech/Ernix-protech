@@ -204,6 +204,10 @@ section{padding:65px 7%}.review-layout,.contact-grid{grid-template-columns:1fr}
         <div class="review-head"><strong>Jennifer M. — Austin, Texas, USA</strong><span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
         <p>I was going through a difficult divorce and felt completely lost. Sky Shield Solutions helped me organize years of scattered messages, emails, and financial records into a clear, well-structured timeline. What once seemed impossible finally became understandable. Their team was discreet, professional, and handled everything with the utmost care and confidentiality. Having everything properly organized gave me the clarity I needed, and my attorney appreciated how well the information was presented. I sincerely recommend Sky Shield Solutions to anyone who needs reliable, confidential and professional investigative support.</p>
       </article>
+      <article class="review-card">
+        <div class="review-head"><strong>Adriana — Spain</strong><span class="review-stars" aria-label="3 out of 5 stars">★★★☆☆</span></div>
+        <p>Overall, I'm very satisfied with the service I received from Sky Shield Solutions. The team was professional, thorough, and attentive to detail, providing well-organized findings that helped me gain a clearer understanding of my situation. My only minor concern was that some of the evidence files were quite large, making them difficult to store and transfer on my phone. I would appreciate an option for compressed files in the future. However, the overall experience was excellent, and I truly appreciate their professionalism, attention to detail, and commitment to client satisfaction.</p>
+      </article>
     </div></div>
     <div class="panel"><h3>Share your experience</h3><p class="help">Your review will be submitted for moderation before publication.</p>
       <form class="review-form" id="reviewForm">
@@ -304,6 +308,10 @@ const approvedReviews=[{
   customer_name:'Jennifer M. — Austin, Texas, USA',
   review_text:"I was going through a difficult divorce and felt completely lost. Sky Shield Solutions helped me organize years of scattered messages, emails, and financial records into a clear, well-structured timeline. What once seemed impossible finally became understandable. Their team was discreet, professional, and handled everything with the utmost care and confidentiality. Having everything properly organized gave me the clarity I needed, and my attorney appreciated how well the information was presented. I sincerely recommend Sky Shield Solutions to anyone who needs reliable, confidential and professional investigative support.",
   rating:5
+},{
+  customer_name:'Adriana — Spain',
+  review_text:"Overall, I'm very satisfied with the service I received from Sky Shield Solutions. The team was professional, thorough, and attentive to detail, providing well-organized findings that helped me gain a clearer understanding of my situation. My only minor concern was that some of the evidence files were quite large, making them difficult to store and transfer on my phone. I would appreciate an option for compressed files in the future. However, the overall experience was excellent, and I truly appreciate their professionalism, attention to detail, and commitment to client satisfaction.",
+  rating:3
 }];
 function say(message,kind=''){status.textContent=message;status.className=('status '+kind).trim();}
 function cardFor(r){
