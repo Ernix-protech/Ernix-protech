@@ -263,6 +263,9 @@ section{padding:65px 7%}.review-layout,.contact-grid{grid-template-columns:1fr}
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 3-7.2 18-3.7-7.1L3 10.2 21 3Z"/><path d="m10.1 13.9 4.5-4.4"/></svg>
           Telegram
         </a>
+        <a class="contact-big" data-contact="threads" href="#">
+          Threads
+        </a>
         <a class="contact-big" data-contact="email" href="#">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
           Email us
@@ -284,12 +287,12 @@ section{padding:65px 7%}.review-layout,.contact-grid{grid-template-columns:1fr}
 
 <script>
 /* CONTACT SETTINGS — add your own details here before publishing. */
-const CONTACTS = { email:"", whatsapp:"", telegram:"", threads:"" };
+const CONTACTS = { email:"skyshieldsolutions360@gmail.com", whatsapp:"", telegram:"t.me/SkySolutionInc", threads:"shield_solution360" };
 const clean = value => value.trim().replace(/^@/,"");
 const makeUrl = {
   email: v => v ? `mailto:${v.trim()}` : "",
   whatsapp: v => v ? `https://wa.me/${v.replace(/\D/g,"")}` : "",
-  telegram: v => v ? (v.startsWith("http") ? v : `https://t.me/${clean(v)}`) : "",
+  telegram: v => v ? (v.startsWith("http") ? v : v.startsWith("t.me/") ? `https://${v}` : `https://t.me/${clean(v)}`) : "",
   threads: v => v ? (v.startsWith("http") ? v : `https://www.threads.net/@${clean(v)}`) : ""
 };
 document.querySelectorAll("[data-contact]").forEach(link=>{
